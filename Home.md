@@ -1,14 +1,10 @@
 This wiki will serve as an in depth guide to installing JESSI on all supported versions. Please select your iOS version (and chipset if on iOS 26+) below for a complete guide. (iOS 14+ is supported, iOS 13.7 and earlier are not supported.)
 
-[iOS 14.0-16.6.1 and 17.0](https://example.com)
-
-[iOS 17.0.1-17.3.1 and 16.7.x](https://example.com)
-
-[iOS 17.4-18.7.5](https://example.com)
-
-[iOS 26+ A12-A14 and M1](https://example.com)
-
-[iOS 26+ A15+ and M2+](https://example.com)
+- [iOS 14.0-16.6.1 and 17.0](https://example.com)
+- [iOS 17.0.1-17.3.1 and 16.7.x](https://example.com)
+- [iOS 17.4-18.7.5](https://example.com)
+- [iOS 26+ A12-A14 and M1](https://example.com)
+- [iOS 26+ A15+ and M2+](https://example.com)
 
 if you are on iOS 26+ and are unsure what chipset you have, please refer to the tables below. A12-A14 and M1 are non-TXM, a15+ and M2+ are TXM. For iPhones, only the generation will be noted unless otherwise specified (ex. iPhone 12 Pro would fall under the iPhone 12 category).
 
