@@ -12,6 +12,11 @@ if you are on iOS 26+ and are unsure what chipset you have, please refer to the 
 
 |Device|Chipset|TXM|
 |---|---|---|
+|iPhone 6s|A9|No|
+|iPhone 7|A10|No|
+|iPhone 8|A11 Bionic|No|
+|iPhone X|A11 Bionic|No|
+|iPhone XR/XS|A12 Bionic|No|
 |iPhone 11|A13 Bionic|No|
 |iPhone 12|A14 Bionic|No|
 |iPhone 13|A15 Bionic|Yes|
