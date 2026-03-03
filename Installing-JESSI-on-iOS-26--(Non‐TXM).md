@@ -1,4 +1,4 @@
-To install JESSI on iOS 26+, we will first install SideStore, and then we will install StikDebug (to enable JIT) and JESSI inside of SideStore. Installing SideStore requires another PC, but after this initial setup you will no longer need a PC. If you already have SideStore and StikDebug installed, skip to Installing JESSI and enabling JIT.
+To install JESSI on iOS 26+ (Non-TXM), we will first install SideStore, and then we will install StikDebug (to enable JIT) and JESSI inside of SideStore. Installing SideStore requires another PC, but after this initial setup you will no longer need a PC. If you already have SideStore and StikDebug installed, skip to Installing JESSI and enabling JIT.
 
 ## Installing SideStore
 
