@@ -40,7 +40,9 @@ Before following this section of the guide, make sure you are connected to wifi,
 4. When it gives you a popup, select "Keep app extensions - use main profile"
 5. After JESSI finishes installing, open StikDebug
 6. Go to the "Scripts" tab and long press on "Amethyst-MeloNX.js", then tap "Set Default"
-7. Tap the "Enable JIT" button, then select JESSI (if it doesn't immediately open JESSI, wait a few seconds and try again)
-8. JESSI is now installed and JIT is enabled! If you close JESSI and need to re-enable JIT, just repeat step 6
+7. Tap the "Enable JIT" button, then long press JESSI
+8. Select "Assign Script", then select "Amethyst-MeloNX.js"
+9. Select JESSI (if it doesn't immediately open JESSI, wait a few seconds and try again)
+10. JESSI is now installed and JIT is enabled! If you close JESSI, make sure to always launch it via the StikDebug JIT enabler
 
 In the System section of the settings tab, JESSI will tell you if JIT is enabled or not. If it is not enabled, you won't be able to start a server or create a forge/neoforge server.
