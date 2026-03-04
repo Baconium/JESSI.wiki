@@ -8,7 +8,7 @@ This wiki will serve as an in depth guide to installing JESSI on all supported v
 
 if you are on iOS 26+ and are unsure if you have a TXM or a Non-TXM device, please refer to the tables below. A12-A14 and M1 devices are non-TXM, a15+ and M2+ are TXM devices. For iPhones, only the generation will be noted unless otherwise specified (ex. iPhone 12 Pro would fall under the iPhone 12 category).
 
-## iPhones ##
+## iPhones
 
 |Device|Chipset|TXM|
 |---|---|---|
@@ -29,7 +29,7 @@ if you are on iOS 26+ and are unsure if you have a TXM or a Non-TXM device, plea
 |iPhone 17|A19|Yes|
 |iPhone 17 Pro/Pro Max/Air|A19 Pro|Yes|
 
-## iPads ##
+## iPads
 
 |Device|Chipset|TXM|
 |---|---|---|
@@ -58,3 +58,9 @@ if you are on iOS 26+ and are unsure if you have a TXM or a Non-TXM device, plea
 |iPad Pro 6|M2|Yes|
 |iPad Pro 7|M4|Yes|
 |iPad Pro 8|M5|Yes|
+
+## iPod Touch 
+
+|Device|Chipset|TXM|
+|---|---|---|
+|iPod Touch 7|A10 Fusion|No|
