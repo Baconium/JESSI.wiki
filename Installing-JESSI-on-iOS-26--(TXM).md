@@ -2,7 +2,7 @@ To install JESSI on iOS 26+ (TXM), we will first install SideStore, and then we 
 
 ## Installing SideStore
 
-1. On your computer, download and install the latest version of [iloader](https://github.com/nab138/iloader) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microslop store
+1. On your computer, download and install the latest release of [iloader](https://github.com/nab138/iloader) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microsoft store
 2. Plug your device into your computer, and trust your computer on your device
 3. Open iloader and ensure that your device is detected (should show on the right side)
 4. Log in with your Apple ID on the left (This will only be sent to the Apple servers)
@@ -21,7 +21,7 @@ To install JESSI on iOS 26+ (TXM), we will first install SideStore, and then we 
 
 In order to enable JIT inside of JESSI, you will need to install StikDebug and use that to enable JIT. Before following this section of the guide, make sure you are connected to wifi, cellular data, or you have airplane mode turned on and connect to the LocalDevVPN VPN.
 
-1. On your device, download the latest version of [StikDebug](https://github.com/StephenDev0/StikDebug)
+1. On your device, download the latest release of [StikDebug](https://github.com/StephenDev0/StikDebug)
 2. Open the SideStore app, go to the "My Apps" tab, and tap the plus button
 3. In the file picker, navigate to the StikDebug ipa you just downloaded, then tap on it to start sideloading it
 4. When it gives you a popup, select "Keep app extensions - use main profile"
@@ -34,7 +34,7 @@ In order to enable JIT inside of JESSI, you will need to install StikDebug and u
 
 Before following this section of the guide, make sure you are connected to wifi, cellular data, or you have airplane mode turned on and connect to the LocalDevVPN VPN.
 
-1. On your device, download the latest version of [JESSI](https://github.com/Baconium/JESSI)
+1. On your device, download the latest release of [JESSI](https://github.com/Baconium/JESSI)
 2. Open the SideStore app, go to the "My Apps" tab, and tap the plus button
 3. In the file picker, navigate to the JESSI ipa you just downloaded, then tap on it to start sideloading it
 4. When it gives you a popup, select "Keep app extensions - use main profile"
