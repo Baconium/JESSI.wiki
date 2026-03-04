@@ -17,7 +17,7 @@ If you already have TrollStore installed, skip to the "Installing JESSI after Tr
 
 This guide will require you to use a computer. MacOS, Linux, and Windows are supported (good luck BSD and TempleOS users)
 
-1. On your computer, Download and install the latest release of [PlumeImpactor](https://github.com/claration/Impactor) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microslop store
+1. On your computer, Download and install the latest release of [PlumeImpactor](https://github.com/claration/Impactor) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microsoft store
 2. Plug your device into your computer, and trust your computer on your device
 3. Open PlumeImpactor, then go to Settings and sign in with your Apple ID (this will only be sent to the Apple servers)
 4. Download the latest release of [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX) and drag it into PlumeImpactor
@@ -45,7 +45,7 @@ This guide will require you to disable Find My on your device. It can be re-enab
 
 1. On your device, open the Settings app, then go to Apple ID > Find My > Find My iPhone
 2. Toggle Find My iPhone off if it is on, then enter your Apple ID password
-3. On your computer, download and install the latest release of [Python3](https://www.python.org/downloads) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microslop store
+3. On your computer, download and install the latest release of [Python3](https://www.python.org/downloads) for your platform. If you are on Linux, you must install usbmuxd (this comes preinstalled on most distros). If you are on Windows, you must install [iTunes](https://www.apple.com/itunes/download/win64), NOT from the Microsoft store
 4. Download the latest release of [TrollRestore](https://github.com/JJTech0130/TrollRestore) for your platform.
 
 The guide from here splits into a Windows/MacOS version, and a Linux version. The Linux guide will work on all platforms assuming you downloaded the Linux release of TrollRestore.
