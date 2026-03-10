@@ -1,6 +1,6 @@
 To install JESSI on iOS 17.4-18.7.5, we will first install SideStore and BaconJITBridge, and then we will install JESSI inside of SideStore. Installing SideStore requires a computer, and you must use a computer to enable JIT every time you close JESSI. If you already have SideStore installed, skip to Installing BaconJITBridge.
 
-**If you are worried about the security of BaconJIT, check out [this page](https://github.com/Baconium/JESSI/wiki/BaconJIT-security-information)
+**If you are worried about the security of BaconJIT, check out [this page](https://github.com/Baconium/JESSI/wiki/BaconJIT-security-information)**
 
 ## Installing SideStore
 
