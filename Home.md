@@ -1,7 +1,7 @@
 This wiki will serve as an in depth guide to installing JESSI on all supported versions. Please select your iOS version (and chipset if on iOS 26+) below for a complete guide. (iOS 14+ is supported, iOS 13.7 and earlier are not supported.)
 
 - [iOS 14.0-16.6.1 and 17.0](https://github.com/Baconium/JESSI/wiki/Installing-JESSI-on-iOS-14.0%E2%80%9016.6.1-and-17.0)
-- [iOS 17.0.1-17.3.1 and 16.7.x](https://example.com)
+- [iOS 17.0.1-17.3.1 and 16.7.x](https://github.com/Baconium/JESSI/wiki/Installing-JESSI-on-iOS-16.7.x-17.0.1%E2%80%9017.3.1)
 - [iOS 17.4-18.7.5](https://github.com/Baconium/JESSI/wiki/Installing-JESSI-on-iOS-17.4%E2%80%9018.7.5)
 - [iOS 26+ A12-A14 and M1](https://github.com/Baconium/JESSI/wiki/Installing-JESSI-on-iOS-26--(Non%E2%80%90TXM)) (Non-TXM)
 - [iOS 26+ A15+ and M2+](https://github.com/Baconium/JESSI/wiki/Installing-JESSI-on-iOS-26--(TXM)) (TXM)
