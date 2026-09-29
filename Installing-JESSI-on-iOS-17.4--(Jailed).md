@@ -1,4 +1,4 @@
-To install JESSI on iOS 17.4-18.7.5, we will first install SideStore, and then we will install StikDebug (to enable JIT) and JESSI inside of SideStore. Installing SideStore requires a computer, but after this initial setup you will no longer need a PC. If you already have SideStore and StikDebug installed, skip to Installing JESSI and enabling JIT.
+To install JESSI on iOS 17.4-18.7.5, we will first install SideStore, and then we will install JESSI inside of SideStore. Installing SideStore requires a computer, but after this initial setup you will no longer need a PC. If you already have SideStore installed, skip to Installing JESSI and enabling JIT. (note: as of JESSI 1.1, installing StikDebug is no longer necessary!)
 
 ## Installing SideStore
 
@@ -17,18 +17,7 @@ To install JESSI on iOS 17.4-18.7.5, we will first install SideStore, and then w
 13. Open the SideStore app, and go to the "My Apps" tab, and tap refresh. Log in with your Apple ID when prompted
 14. SideStore is now set up and ready!
 
-## Installing StikDebug
-
-In order to enable JIT inside of JESSI, you will need to install StikDebug and use that to enable JIT. Before following this section of the guide, make sure you are connected to wifi, cellular data, or you have airplane mode turned on and connect to the LocalDevVPN VPN.
-
-1. On your idevice, download the latest release of [StikDebug](https://github.com/StephenDev0/StikDebug)
-2. Open the SideStore app, go to the "My Apps" tab, and tap the plus button
-3. In the file picker, navigate to the StikDebug ipa you just downloaded, then tap on it to start sideloading it
-4. When it gives you a popup, select "Keep app extensions - use main profile"
-5. After StikDebug finishes installing, plug your idevice into your computer and trust your computer on your idevice
-6. On your computer, open iloader and click the "Manage Pairing File" button
-7. In the StikDebug row, click the "Place" button to place your idevices pairing file inside of StikDebug
-8. StikDebug is now set up and ready!
+(NOTE: if you get an error about your pairing file being invalid, please refer to [this guide]() in order to fix it)
 
 ## Installing JESSI and enabling JIT
 
@@ -38,8 +27,9 @@ Before following this section of the guide, make sure you are connected to wifi,
 2. Open the SideStore app, go to the "My Apps" tab, and tap the plus button
 3. In the file picker, navigate to the JESSI ipa you just downloaded, then tap on it to start sideloading it
 4. When it gives you a popup, select "Keep app extensions - use main profile"
-5. After JESSI finishes installing, open StikDebug
-6. Tap the "Enable JIT" button, then select JESSI (if it doesn't immediately open JESSI, wait a few seconds and try again)
-7. JESSI is now installed and JIT is enabled! If you close JESSI and need to re-enable JIT, just repeat step 6
+5. After JESSI finishes installing, go to the Settings tab and tap the "Import Pairing File" button (you may follow the tutorial first if you are prompted to, though it is not required)
+6. In the file browser, navigate to Browse > On My iPhone > SideStore, and tap "ALTPairingFile.mobiledevicepairing"
+7. Tap the "Enable JIT" button
+8. Assuming you didn't get any errors, JIT is now enabled!
 
-In the System section of the settings tab, JESSI will tell you if JIT is enabled or not. If it is not enabled, you won't be able to start a server or create a forge/neoforge server.
+In the System section of the settings tab, JESSI will tell you if JIT is enabled or not. If it is not enabled, you won't be able to start a server or create a forge/neoforge server. However, if you are connected to LocalDevVPN and have your pairing file placed, JIT will be enabled automatically when it is required.
