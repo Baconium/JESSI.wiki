@@ -1,4 +1,6 @@
-To install JESSI on iOS 17.4-18.7.5, we will first install SideStore, and then we will install JESSI inside of SideStore. Installing SideStore requires a computer, but after this initial setup you will no longer need a PC. If you already have SideStore installed, skip to Installing JESSI and enabling JIT. (note: as of JESSI 1.1, installing StikDebug is no longer necessary!)
+To install JESSI on iOS 17.4+, we will first install SideStore, and then we will install JESSI inside of SideStore. Installing SideStore requires a computer, but after this initial setup you will no longer need a PC. If you already have SideStore installed, skip to Installing JESSI and enabling JIT. (note: as of JESSI 1.1, installing StikDebug is no longer necessary!)
+
+### If your device is jailbreakable, I would strongly recommend jailbreaking and installing JESSI via TrollStore Lite instead. You can check if your device is jailbreakable, check [this page](https://ios.cfw.guide/get-started/)
 
 ## Installing SideStore
 
@@ -17,7 +19,7 @@ To install JESSI on iOS 17.4-18.7.5, we will first install SideStore, and then w
 13. Open the SideStore app, and go to the "My Apps" tab, and tap refresh. Log in with your Apple ID when prompted
 14. SideStore is now set up and ready!
 
-(NOTE: if you get an error about your pairing file being invalid, please refer to [this guide]() in order to fix it)
+(NOTE: if you get an error about your pairing file being invalid, please refer to [this guide](https://github.com/Baconium/JESSI/wiki/Fix-Pairing-File-Issues) in order to fix it)
 
 ## Installing JESSI and enabling JIT
 
