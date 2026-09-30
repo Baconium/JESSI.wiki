@@ -76,7 +76,7 @@ The guide from here splits into a Windows/MacOS version, and a Linux version. Th
 
 ## Installing JESSI after TrollStore has been installed
 
-This guide can be done on all idevices on all versions (assuming TrollStore is installed.
+This guide can be followed on all idevices assuming that TrollStore is installed.
 
 1. Download the latest release of [JESSI](https://github.com/baconium/jessi)
 2. Open TrollStore and tap the "+" button in the top right
@@ -84,4 +84,4 @@ This guide can be done on all idevices on all versions (assuming TrollStore is i
 4. Tap the "Install" button
 5. JESSI is now installed on your idevice!
 
-There is no need for any additional steps for enabling JIT, since TrollStore allows JESSI to enable JIT automatically. As a side note, JESSI will run the JVM in a separate process on idevice (this means that you can stop servers without it crashing the app), and doesn't require location permissions or playing silent audio in the background in order to run in the background.
+There is no need for any additional steps for enabling JIT, since TrollStore allows JESSI to enable JIT automatically. As a side note, JESSI will run the JVM in a separate process on your device (this means that you can stop servers without it crashing the app), and doesn't require location permissions or playing silent audio in the background in order to run in the background.
